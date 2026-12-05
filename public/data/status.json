@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "success",
-  "startedAt": "2026-12-05T01:01:25Z",
-  "finishedAt": "2026-12-05T01:01:25Z",
-  "lastSuccessfulAt": "2026-12-05T01:01:25Z",
+  "startedAt": "2026-12-05T10:50:13Z",
+  "finishedAt": "2026-12-05T10:50:14Z",
+  "lastSuccessfulAt": "2026-12-05T10:50:13Z",
   "added": 50,
   "target": 50,
-  "totalUnique": 6200,
-  "duplicateCount": 33,
-  "invalidCount": 7,
+  "totalUnique": 6250,
+  "duplicateCount": 31,
+  "invalidCount": 2,
   "scheduleHours": 2,
   "snapshotLimit": 1000,
   "sources": [
@@ -18,40 +18,40 @@
       "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
       "status": "success",
       "candidates": 4359,
-      "valid": 46,
+      "valid": 44,
       "invalid": 0,
-      "added": 26,
+      "added": 17,
       "error": null,
-      "scanned": 46
+      "scanned": 44
     },
     {
       "id": "no-more-walls",
       "name": "No More Walls",
       "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
       "status": "success",
-      "candidates": 282,
-      "valid": 45,
-      "invalid": 0,
-      "added": 17,
+      "candidates": 286,
+      "valid": 41,
+      "invalid": 2,
+      "added": 12,
       "error": null,
-      "scanned": 45
+      "scanned": 43
     },
     {
       "id": "igareck-black-vless",
       "name": "iGareck Black VLESS",
       "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
       "status": "success",
-      "candidates": 1052,
-      "valid": 37,
-      "invalid": 7,
-      "added": 7,
+      "candidates": 2032,
+      "valid": 43,
+      "invalid": 0,
+      "added": 21,
       "error": null,
-      "scanned": 44
+      "scanned": 43
     }
   ],
   "errors": [],
   "connectionTested": false,
-  "deferredCandidates": 5603,
+  "deferredCandidates": 6594,
   "origin": "api",
-  "runId": "3def1768-5bee-4315-adc5-63cf56a7681e"
+  "runId": "d6c0fcee-6fd9-471e-9f5b-bff16da03a01"
 }
