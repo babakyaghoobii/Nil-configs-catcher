@@ -1,8 +1,808 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T03:32:59Z",
-  "totalUnique": 6500,
+  "generatedAt": "2026-12-07T15:31:40Z",
+  "totalUnique": 6550,
   "configs": [
+    {
+      "id": "526ad81df665c9ead15c70ede20a880dc5356e8c9507ae867b482a5890a97bea",
+      "uri": "vless://e70665b6-6fcd-4e8d-b9cf-cc39bd2ee5bc@50.7.120.166:443?flow=xtls-rprx-vision&security=tls&sni=bormjble.failspace.top&alpn=h2&fp=firefox#Babak-vlss-09-49-00",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-49-00",
+      "host": "50.7.120.166",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "3691dbb2c4cc8d9485da1fb78f5760fc6e64c499ffc73bef911dc77deed680a2",
+      "uri": "vless://11fbe374-35e9-45f7-8402-01a7b6842768@185.134.203.106:443?sni=1.3.3.7&flow=xtls-rprx-vision&fp=firefox&security=tls#Babak-vlss-09-48-99",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-99",
+      "host": "185.134.203.106",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "0239ad057eba15b742acc687e7a8bae3e89206818845b27dcf1ffc2877ac9703",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTIyLjgzIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0MTdkMjdmYi1jYjkzLTNiZDgtOWJmNy03MWNkOTEzMTk4MjEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGdjZWZvbW4iLCJwb3J0IjoyMDk1LCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTk4IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-98",
+      "host": "172.67.122.83",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "fac9359e73ebd9dd1d356d2f735b33f6f0dad5db156a8c7444ffd54b88448369",
+      "uri": "vless://ce440dcf-e570-4a50-af37-bf588ee8a988@172.67.141.182:443?sni=6qwoom7kdrcoan3ui4ra5dy.pages.dev&type=ws&host=6qwoom7kdrcoan3ui4ra5dy.pages.dev&path=/vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Babak-vlss-09-48-97",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-97",
+      "host": "172.67.141.182",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "d0386088d3465640acc3496dd58a50b774dda29a4e59c53604952ce131bf9e74",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTI4LjM3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0MTdkMjdmYi1jYjkzLTNiZDgtOWJmNy03MWNkOTEzMTk4MjEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGdjZWZvbW4iLCJwb3J0IjoyMDk1LCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTk2IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-96",
+      "host": "172.67.128.37",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "c9f9349872d781fcb36ca34b90e63f792717fa47072f14b4784972f3d6573bc7",
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?sni=55661dt.nl9.hopnode.icu&fp=firefox&security=tls#Babak-vlss-09-48-95",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-95",
+      "host": "164.5.225.125",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "f63526732dc460a5366e87d4844a3a8d1204475d8500a110934689a22e9a537d",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTMuMTk3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0MTdkMjdmYi1jYjkzLTNiZDgtOWJmNy03MWNkOTEzMTk4MjEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGdjZWZvbW4iLCJwb3J0IjoyMDk1LCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTk0IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-94",
+      "host": "172.67.13.197",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "45c37a9d819e2c88e43a509a9857c55bf02aa1ef7e6a702b89cf94f8cfe4e8e3",
+      "uri": "vless://dac0e736-5c69-4b7c-8b1d-27cbbc3bd948@1c.hlclub.tech:8446?type=grpc&security=reality&fp=firefox&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&sid=555ac69b22424282&sni=1c.hlclub.tech&serviceName=grpc-tunnel&spx=/6ba4a0d08820a67a#Babak-vlss-09-48-93",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-93",
+      "host": "1c.hlclub.tech",
+      "port": 8446,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "c37af85ec5d5d70690f0025b934fe5372e1f198733cbe59cb155dcd668956e7e",
+      "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?sni=55661dt.nl9.hopnode.icu&fp=firefox&security=tls#Babak-vlss-09-48-92",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-92",
+      "host": "13.141.51.162",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "af01f7eb8a2b0743543957f1056b8857cff0334cd8896942365baa3ea87ce167",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTMxLjI0NSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMGI2NWJiMDYtNmIyOC00ODdhLThlM2MtODIwZGRhNTFlOTc3IiwibmV0Ijoid3MiLCJwYXRoIjoiL2RUOXMzSHFnWmVEM2VBcHpEQWZoT0hxIiwicG9ydCI6ODAsInBzIjoiQmFiYWstdm0tMDktNDgtOTEiLCJ0bHMiOiIiLCJ0eXBlIjoiY2hhY2hhMjAtcG9seTEzMDUiLCJzZWN1cml0eSI6ImNoYWNoYTIwLXBvbHkxMzA1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-91",
+      "host": "172.67.131.245",
+      "port": 80,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "526fedd571bbc4f1466b74c827c3bf0746126f7c9e82cff3a2a63f10791675dc",
+      "uri": "vless://dac0e736-5c69-4b7c-8b1d-27cbbc3bd948@1c.hlclub.tech:8446?type=grpc&security=reality&fp=chrome&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&sid=555ac69b22424282&sni=1c.hlclub.tech&serviceName=grpc-tunnel&spx=/6ba4a0d08820a67a#Babak-vlss-09-48-90",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-90",
+      "host": "1c.hlclub.tech",
+      "port": 8446,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "32e059788b931a2e86cc97a7f0e426915bec900169658d9f70e52d8a74c19fab",
+      "uri": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?sni=fc82dfx.nl8.h1clayd.click&fp=chrome&security=tls#Babak-vlss-09-48-89",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-89",
+      "host": "13.141.36.136",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "7f46d0e16ea92735cfbf1ee2bacae8a00d61bdaf5aedbb438fccda2516aeab33",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTMyLjE1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxOGU1ZjQwZi1iZGE2LTRjMTUtOTMzNC1lODdjZGE2MDQ3YWYiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcmF5IiwicG9ydCI6NDQzLCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTg4IiwidGxzIjoidGxzIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-88",
+      "host": "172.67.132.15",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "6bc85fcd597807c5e9dbdebfcbe764379fee20f11ebf7ad2f9c7ddc75d16c885",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTM1LjE5NSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYjNhMjFkZWYtNWZjYy00N2E4LWE2YTAtYTM0ZTI5ZDUyODhhIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzczUxMDY4IiwicG9ydCI6NDQzLCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTg3IiwidGxzIjoidGxzIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-87",
+      "host": "172.67.135.195",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "ba5807332794a8adf0606203498e00332930f019aab0920b94190724f752c30a",
+      "uri": "vless://dac0e736-5c69-4b7c-8b1d-27cbbc3bd948@1c.hlclub.tech:8446?encryption=none&fp=firefox&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#Babak-vlss-09-48-86",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-86",
+      "host": "1c.hlclub.tech",
+      "port": 8446,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "e822a6e7383b87750cf3bc85f51b817487a29b9e3a38e5999a1c7007c3644f3c",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTM2LjE5IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0MTdkMjdmYi1jYjkzLTNiZDgtOWJmNy03MWNkOTEzMTk4MjEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGdjZWZvbW4iLCJwb3J0IjoyMDk1LCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTg1IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-85",
+      "host": "172.67.136.19",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "9fe190ae87c7b5f7cc4350d8111f78273b19c6e16fa600f93777a9e265acfd07",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@45.95.232.233:27020?type=grpc&security=reality&fp=firefox&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&sid=555ac69b22424282&sni=1c.hlclub.tech&mode=gun&serviceName=grpc-tunnel#Babak-vlss-09-48-84",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-84",
+      "host": "45.95.232.233",
+      "port": 27020,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "0107a23eb689db23165ecfc8114c9f06707153828c967cc6f27ff8e7663dacca",
+      "uri": "vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#Babak-vlss-09-48-83",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-83",
+      "host": "8.217.1.203",
+      "port": 8443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "463ff83ac42c7180dd86836f56ad3492c159a95909047f99542bfc950566c9b9",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTQzLjEyOSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNGE0N2U2ODAtZDg2MC00ZTYzLTlmYTYtODEzODU3ZmIwZjQyIiwibmV0Ijoid3MiLCJwYXRoIjoiNGE0N2U2ODAiLCJwb3J0Ijo4MCwicHMiOiJCYWJhay12bS0wOS00OC04MiIsInRscyI6IiIsInR5cGUiOiJhZXMtMTI4LWdjbSIsInNlY3VyaXR5IjoiYWVzLTEyOC1nY20iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-82",
+      "host": "172.67.143.129",
+      "port": 80,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "2e7178630ca0ca73c38ff8b3b1fdad0a58ad0bf25590c1efb3de354957fb9fe1",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@45.95.232.233:27015?mode=auto&path=%2Fxh&pbk=Y1HhtxYRbW5hHs8AbfIzKG_TU3iHO9ClcYjzKY5DOW4&security=reality&sid=a5dccceb609d8e2b&sni=1c.hlclub.tech&type=xhttp&fp=ios#Babak-vlss-09-48-81",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-81",
+      "host": "45.95.232.233",
+      "port": 27015,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "bfe000ac478fd20d47e46cfe1ae67d97ef749f246a206d13673b254d85f02248",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTQ3LjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hnY2Vmb21uIiwicG9ydCI6MjA5NSwicHMiOiJCYWJhay12bS0wOS00OC04MCIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-80",
+      "host": "172.67.147.162",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "1aaa32b30ed91d8cabe86d100115064a3dcfd713dac387616721972935fe7538",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@45.95.232.233:27015?mode=auto&path=%2Fxh&pbk=Y1HhtxYRbW5hHs8AbfIzKG_TU3iHO9ClcYjzKY5DOW4&security=reality&sid=a5dccceb609d8e2b&sni=1c.hlclub.tech&type=xhttp&fp=edge#Babak-vlss-09-48-79",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-79",
+      "host": "45.95.232.233",
+      "port": 27015,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "dc91630be6abc144cca80ef7997152658015ff447c4c9c99206d98f84cd9e9ee",
+      "uri": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@194.147.173.117:443?sni=uk1.connectsuite.org&type=ws&host=uk1.connectsuite.org&path=/cdn-cgi/wsfp=chrome&security=tls#Babak-vlss-09-48-78",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-78",
+      "host": "194.147.173.117",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "40f4c63ecab5ca3e3ecc1b11f39ee0cbb36e7c05dbc590a74a8e206c8963f3b1",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTUwLjgyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJlMzUwMjZkYS1lOTg1LTQ5Y2EtYjQzYi0yNzYwNjJhNTM1YTYiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcE5WN2l6UkZMTzhyR0NrSUg2NmtNRlBhIiwicG9ydCI6NDQzLCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTc3IiwidGxzIjoidGxzIiwidHlwZSI6ImNoYWNoYTIwLXBvbHkxMzA1Iiwic2VjdXJpdHkiOiJjaGFjaGEyMC1wb2x5MTMwNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-77",
+      "host": "172.67.150.82",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "01864fe38c20ba3a9daf73d2894bb5be92f17a9591740afd3895d41b020ed00d",
+      "uri": "vless://3fca127d-f515-4afe-8742-32478fc784e4@9.247.23.153:443?sni=crops-video.download&flow=xtls-rprx-vision&fp=firefox&security=tls#Babak-vlss-09-48-76",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-76",
+      "host": "9.247.23.153",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "cf2a09bf26edb56304e87b1df5d41648475190fcb490d8faedf3868175b90d66",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTUxLjExNSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hnY2Vmb21uIiwicG9ydCI6MjA5NSwicHMiOiJCYWJhay12bS0wOS00OC03NSIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-75",
+      "host": "172.67.151.115",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "2a6543ccf4481bdf3987b20d7dc4545e3fba03c79e0bc7236a8d872489f927ec",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@1c.hlclub.tech:27020?fp=ios&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#Babak-vlss-09-48-74",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-74",
+      "host": "1c.hlclub.tech",
+      "port": 27020,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "1826758bfee0b63bd2e3ba90472f3558d0e691f19695fb0a8ef4cd743fc567c1",
+      "uri": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.164:443?sni=ea3933t.fi1.h1clayd.click&fp=firefox&security=tls#Babak-vlss-09-48-73",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-73",
+      "host": "13.141.36.164",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "cfa157e23fd893ff046643db8392cd5ece0db14eb61c877c01cbfe600a038d9a",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTU4LjE0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hnY2Vmb21uIiwicG9ydCI6MjA5NSwicHMiOiJCYWJhay12bS0wOS00OC03MiIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-72",
+      "host": "172.67.158.147",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "cda2ba16e359487b551d3687a1dfd77c54b32cf90c9abca5968bc64bc89e3708",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@1c.hlclub.tech:27020?encryption=none&mode=gun&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc&fp=safari#Babak-vlss-09-48-71",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-71",
+      "host": "1c.hlclub.tech",
+      "port": 27020,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "c45985d073a90c059eed2f5aec8762320b379088b25568bf922fc36e08df03b0",
+      "uri": "vless://3f726ef3-1385-4715-9ca8-f3513c687240@153.56.231.190:443?sni=3312eax.fi20.nodegate.club&fp=chrome&security=tls#Babak-vlss-09-48-70",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-70",
+      "host": "153.56.231.190",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "124620467ecbc669cd09265cf549f5a5bcc5f2c9c4277e01d5a282abeeb4c5d5",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTYwLjk5IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJhODY5YzU1Ny01YzdkLTQyNmYtOTAzOS0wMjc5YzE2MzUyYmMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3N3cyIsInBvcnQiOjQ0MywicHMiOiJCYWJhay12bS0wOS00OC02OSIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-69",
+      "host": "172.67.160.99",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "371cc28a57b15f29de4373ed2f32a1c035d6086fa0bc7a5dac917c794f783de7",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@1c.hlclub.tech:27020?encryption=none&mode=gun&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc&fp=firefox#Babak-vlss-09-48-68",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-68",
+      "host": "1c.hlclub.tech",
+      "port": 27020,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "fb66b632dd720014b9ade51bcf1417575e27d83eac379f89c3a1006b48328451",
+      "uri": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@3e043ex.de40.hopnode.icu:443?sni=3e043ex.de40.hopnode.icu&fp=chrome&security=tls#Babak-vlss-09-48-67",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-67",
+      "host": "3e043ex.de40.hopnode.icu",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "71cb7a2aa4c28cb70268fed044e52c54dc9a8c4101cbe35193ec84510d5c4fd1",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTguMjQ3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0MTdkMjdmYi1jYjkzLTNiZDgtOWJmNy03MWNkOTEzMTk4MjEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGdjZWZvbW4iLCJwb3J0IjoyMDk1LCJwcyI6IkJhYmFrLXZtLTA5LTQ4LTY2IiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-66",
+      "host": "172.67.18.247",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "f374da3dc53d262dcda77e213922fa2d2c17ae152d3abe0b6d2fdfdd3613c0b0",
+      "uri": "vless://d199d953-be71-4e19-807b-7df54286733f@1c.hlclub.tech:27020?encryption=none&mode=gun&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#Babak-vlss-09-48-65",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-65",
+      "host": "1c.hlclub.tech",
+      "port": 27020,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "99f3698076d95dc1ab7da3e4cce4ff47e15a1fa9a208cfee5b9d29313aef5d81",
+      "uri": "vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@bd5102t.de21.nodegate.club:443?sni=bd5102t.de21.nodegate.club&fp=firefox&security=tls#Babak-vlss-09-48-64",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-64",
+      "host": "bd5102t.de21.nodegate.club",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "232e6e6d08230dfde2d157bd16faef0380606421baff6c53da79f8597d92a1e6",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTgzLjUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjgyNGM1OGIxLTY1YmEtNDY4MC1hNjA5LTY2M2EwMDBkYmI5MiIsIm5ldCI6IndzIiwicGF0aCI6Ii93c3MxMzg4OSIsInBvcnQiOjQ0MywicHMiOiJCYWJhay12bS0wOS00OC02MyIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-63",
+      "host": "172.67.183.5",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "be9ee3e6be9fc6d6c18a8ece33f3a2decc5991ff310291bf91dfb3f863098b06",
+      "uri": "vless://1a5906da-d10b-45d1-a74b-c01716e6a899@157.228.182.174:443?security=reality&flow=xtls-rprx-vision&fp=safari&pbk=rUVMdgpr8jwM4R_SEVraLl7daVpqaXy8LuhCYyhWrng&sid=16a2b3c4d5e6f708&sni=gateway.icloud.com#Babak-vlss-09-48-62",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-62",
+      "host": "157.228.182.174",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "3812e0bf23b1b415d9bcc3bc11b75a38afa86f47273bbd2dfb58d36f063844ae",
+      "uri": "vless://b4887bab-f981-43d3-8d74-43390cc7bc10@92.243.74.21:443?sni=gm2.omgcloud.ru&flow=xtls-rprx-vision&fp=edge&security=tls#Babak-vlss-09-48-61",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-61",
+      "host": "92.243.74.21",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "362acc8aa1bfad9deec380321fb23947c2a01ef2c6c95d1f4b086875936e2075",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTg0LjUzIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxY2VjMWViYy1iNDg5LTQ3NjktZjJkOS1lMDc5YjU4MzJhNjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2xvdWRjb25lYWFhIiwicG9ydCI6ODQ0MywicHMiOiJCYWJhay12bS0wOS00OC02MCIsInRscyI6InRscyIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-60",
+      "host": "172.67.184.53",
+      "port": 8443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "4dcc50cafca15b775e1bdce337568b868997117baa9d2de4fdbd2a1379c012c5",
+      "uri": "vless://43add026-128a-47d3-a403-b3875b4638db@150.241.92.209:8446?security=reality&sni=yastatic.net&type=xhttp&path=%2Fsomonxh&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&sid=bcefc042d39188e0#Babak-vlss-09-48-59",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-59",
+      "host": "150.241.92.209",
+      "port": 8446,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "c86336b1668e9c9967cec796c67ae69ee9ebd2bb41ba85e273c21a6a7ebade98",
+      "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.26.6.109:2053?sni=pilot4f8f.pages.dev&type=ws&host=pilot4f8f.pages.dev&path=/fp=chrome&security=tls#Babak-vlss-09-48-58",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-58",
+      "host": "104.26.6.109",
+      "port": 2053,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "b1b1ea3576ed48b9cd5812cedc589a2c2c9bc38c2941427a4a65c0e43bc0dad0",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTg4LjExMCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hnY2Vmb21uIiwicG9ydCI6MjA5NSwicHMiOiJCYWJhay12bS0wOS00OC01NyIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-57",
+      "host": "172.67.188.110",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "d077187e47d3085d57c6855289ade9165c0f267f8eb7b489647ecf829bdc68f8",
+      "uri": "vless://3313e7ff-bc96-421b-a3a6-ebf8f84f57d4@217.60.27.8:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=de.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402#Babak-vlss-09-48-56",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-56",
+      "host": "217.60.27.8",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "ad4334be6e341fa583b7a511220136ee4049370bc2b3709a2cf65c892e5d5de1",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0=@89.127.3.124:443#Babak-ss-09-48-55",
+      "protocol": "ss",
+      "name": "Babak-ss-09-48-55",
+      "host": "89.127.3.124",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "474db133936e39b397edb98072c3a26ef1593dcf64386f4c381d6a08a2263e64",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTg5LjgiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjQxN2QyN2ZiLWNiOTMtM2JkOC05YmY3LTcxY2Q5MTMxOTgyMSIsIm5ldCI6IndzIiwicGF0aCI6Ii9oZ2NlZm9tbiIsInBvcnQiOjIwOTUsInBzIjoiQmFiYWstdm0tMDktNDgtNTQiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-54",
+      "host": "172.67.189.8",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
+    {
+      "id": "2fc630bae3558efb5c090c42dedd32a297c4774652cd4ebaca90c13f69b4f8ce",
+      "uri": "vless://3313e7ff-bc96-421b-a3a6-ebf8f84f57d4@217.60.27.8:443?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&sni=de.srv.hiddenmedia.pw#Babak-vlss-09-48-53",
+      "protocol": "vless",
+      "name": "Babak-vlss-09-48-53",
+      "host": "217.60.27.8",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "igareck-black-vless",
+          "name": "iGareck Black VLESS",
+          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
+        }
+      ]
+    },
+    {
+      "id": "9bf766a24f2db7aa404acba2d9caf618684cc02a3c2c054202a68deaad2ef9e8",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@54.75.77.67:443#Babak-ss-09-48-52",
+      "protocol": "ss",
+      "name": "Babak-ss-09-48-52",
+      "host": "54.75.77.67",
+      "port": 443,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "no-more-walls",
+          "name": "No More Walls",
+          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
+        }
+      ]
+    },
+    {
+      "id": "36741cd51780ab114a2feae5bb29b49a5a39267e97b714413e40bba91fa44361",
+      "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMTkuOTciLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjQxN2QyN2ZiLWNiOTMtM2JkOC05YmY3LTcxY2Q5MTMxOTgyMSIsIm5ldCI6IndzIiwicGF0aCI6Ii9oZ2NlZm9tbiIsInBvcnQiOjIwOTUsInBzIjoiQmFiYWstdm0tMDktNDgtNTEiLCJ0bHMiOiIiLCJ0eXBlIjoiYXV0byIsInNlY3VyaXR5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6IiJ9",
+      "protocol": "vmess",
+      "name": "Babak-vm-09-48-51",
+      "host": "172.67.19.97",
+      "port": 2095,
+      "firstSeenAt": "2026-12-07T15:31:39Z",
+      "sources": [
+        {
+          "id": "v2ray-aggregator",
+          "name": "V2Ray Aggregator",
+          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
+        }
+      ]
+    },
     {
       "id": "ce052c0365a2812b7e69ef1adbbfa3443c5eba4ea63d2abbfe9462f37f8d391a",
       "uri": "vmess://eyJhZGQiOiIxNzIuNjcuMjM4LjE1MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hnY2Vmb21uIiwicG9ydCI6MjA5NSwicHMiOiJCYWJhay12bS0wOS0zOC01MCIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoiIn0=",
@@ -15200,806 +16000,6 @@
           "id": "igareck-black-vless",
           "name": "iGareck Black VLESS",
           "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "59abcb03d02d1376ed2fbe97c9711fed98fb61e7825726eb82dc0fc77798a439",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2FdZIHpycrE61WGREiZbV&mode=auto&insecure=0#Babak-vlss-07-39-00",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-39-00",
-      "host": "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "6edd5659f1be3c7cda75a119075de8aae4acec74beef6c850b4e7a054e843941",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2F7jC8xzABUFu62iKiAPsd5ZFUETO&mode=auto&insecure=0#Babak-vlss-07-38-99",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-99",
-      "host": "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "e5a552061292ae6b933da953cc91c7c86a79384ae56916af60d792f3a6340cd8",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2FdZIHpycrE61WGREiZbV&mode=auto&insecure=0#Babak-vlss-07-38-98",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-98",
-      "host": "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "e8416b7adb20d7ecf155bb8529d40ef7fb450f41cc1eb64c95ea7ea31d278d7a",
-      "uri": "vless://aff1b196-478c-425a-9403-7ea15d9aafdf@185.200.64.124:443?sni=hkg.kkp.us.ci&type=ws&host=hkg.kkp.us.ci&path=/487e07e6-2930-4e71-99b3-6792e5909f16fp=chrome&security=tls#Babak-vlss-07-38-97",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-97",
-      "host": "185.200.64.124",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "3bd162a9f83f6822d3df2f6b3faa6a5610b7bdbe81e564a13af8e2152593d577",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2FdZIHpycrE61WGREiZbV&mode=auto&insecure=0#Babak-vlss-07-38-96",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-96",
-      "host": "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "ee553fc255179f339d98ae7926b756e0735bee83dbc3281d2611610d4e9c085c",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2F7jC8xzABUFu62iKiAPsd5ZFUETO&mode=auto&insecure=0#Babak-vlss-07-38-95",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-95",
-      "host": "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "e57b44283935a579580064fd3654cb8b78b4c24c8c9bd5ddaabb90f72d4fd095",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2F7jC8xzABUFu62iKiAPsd5ZFUETO&mode=auto&insecure=0#Babak-vlss-07-38-94",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-94",
-      "host": "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "151e66820c430d15e4edfd757290aa545031d06d7f20a1ee818a6539beec6b7e",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2FdZIHpycrE61WGREiZbV&mode=auto&insecure=0#Babak-vlss-07-38-93",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-93",
-      "host": "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "f2a2485f81f8b6b2386b5ddaba17b4109873cc72f0f52ca1c2ffd9abce4c4f2a",
-      "uri": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?#Babak-vlss-07-38-92",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-92",
-      "host": "62.210.91.2",
-      "port": 23576,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "9ca545f983b75d2f7f65f25b4d4856dc44c8555bfcbe97062cdb3381f6b040e6",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443?encryption=none&security=tls&sni=s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc&path=%2F7jC8xzABUFu62iKiAPsd5ZFUETO&mode=auto&insecure=0#Babak-vlss-07-38-91",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-91",
-      "host": "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "59a777072c832601f0828cb93acc380ea5a6802584f29bc02dae0be88c6294f3",
-      "uri": "vless://d2f2639b-ff62-4553-abce-d75e231b300c@qqqqqqqq.99944444.xyz:443?security=tls&type=xhttp&path=%2FNgInAz8EvgxBHueA9ne8tqLzLX&host=qqqqqqqq.99944444.xyz&packetEncoding=none&alpn=http%2F1.1&sni=qqqqqqqq.99944444.xyz&fp=android&mode=auto#Babak-vlss-07-38-90",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-90",
-      "host": "qqqqqqqq.99944444.xyz",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "a6a8c074de025b52f51fdea2b04e6c4db8e26d49d26d3ab4af1a0e596a4d0ce7",
-      "uri": "vless://d0681c8c-45e0-403d-89e4-1a0800d284a3@152.232.82.195:443?flow=xtls-rprx-vision&security=reality&sni=api.videobereg.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#Babak-vlss-07-38-89",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-89",
-      "host": "152.232.82.195",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "30f1d93b9ad7ac0ed377a90dfdc60aeb82dfcf1a65624a54c69de448eb20e792",
-      "uri": "vless://c6b0a7f0-4a4e-47aa-975a-35988278ab85@ipfast.kingmna.com:443?sni=cdn.akamai.steamstatic.com&type=ws&host=fraboijji.global.ssl.fastly.net.&path=/fp=chrome&security=tls#Babak-vlss-07-38-88",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-88",
-      "host": "ipfast.kingmna.com",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "73e279f3da68ab370cb2e129893ae534a866c058934308cad0f97812f72f0f4e",
-      "uri": "ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@167.88.63.82:2375#Babak-ss-07-38-87",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-87",
-      "host": "167.88.63.82",
-      "port": 2375,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "91cbc8b60cbc0a4d8de5ec4fa39c1fec683b65c5baed88f0bae16325042f7adc",
-      "uri": "vless://4522dc13-e4f2-4ab4-94b6-5793770bafeb@152.232.82.195:443?flow=xtls-rprx-vision&security=reality&sni=api.videobereg.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#Babak-vlss-07-38-86",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-86",
-      "host": "152.232.82.195",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "8d009786e7ccc7bb729adc866f54377d3a37bbddcff75a2a43a26ea85b24b05c",
-      "uri": "ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@38.64.138.145:7002#Babak-ss-07-38-85",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-85",
-      "host": "38.64.138.145",
-      "port": 7002,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "245ab9eec5386e6b0cb8030b17de9a5381236fdc0b26cd83c4d09e0a91c7bcd0",
-      "uri": "vless://0a4f1c90-a632-4c69-a8f1-9ebf9acaae71@3x-sub.linzhonghong.com:443?encryption=none&security=tls&type=ws&path=%2Fws7f3k9x2q8m#Babak-vlss-07-38-84",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-84",
-      "host": "3x-sub.linzhonghong.com",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "cba6c646ed8c4b0182c4cbe0db007ad9f3973703fe7f3b1ad7e25fcbab28df14",
-      "uri": "vless://0173d52e-8e1b-4681-831e-11529677b72f@one.alpheratzz.org:8443?sni=api-6b04608f.adhil.uk&alpn=h2&flow=xtls-rprx-vision&fp=safari&security=tls#Babak-vlss-07-38-83",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-83",
-      "host": "one.alpheratzz.org",
-      "port": 8443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "c28bbaa072ccf3595187b8fccdf0d3ca7fa0a82da02d200b0c4cd85f4f998091",
-      "uri": "ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ=@167.88.61.175:8008#Babak-ss-07-38-82",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-82",
-      "host": "167.88.61.175",
-      "port": 8008,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "a44304ae7d39403bb8f28744eca3e7c002b4b1a3271e88cc6b215ab21500bc25",
-      "uri": "vless://ba373a70-295f-482d-a471-8bc17b54e23b@79.141.163.152:443?encryption=none&fp=firefox&pbk=pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ&security=reality&serviceName=neurex&sid=27350908de933e09&sni=usa.899themes.pro&type=grpc#Babak-vlss-07-38-81",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-81",
-      "host": "79.141.163.152",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "f041cedc8bf5f7b1fbd06fc459a52b521312c8a0f538cb6b52e83650adefabe5",
-      "uri": "ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@38.75.136.21:5601#Babak-ss-07-38-80",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-80",
-      "host": "38.75.136.21",
-      "port": 5601,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "956ea234707dd1665543c56de17b3dfd38c7f8a9e9e8f49c0bddb112c6159c36",
-      "uri": "vless://8215052e-4e1e-4205-948e-084eb0b4efee@5.202.14.218:2083?security=reality&encryption=none&pbk=wsoMEZUh-R_4i4TUwmPi3o0UIwaD7EcwGHl_Z-YQVR4&headerType=none&fp=chrome&spx=%2F3ZNw3pVLDYpKKRn&type=tcp&flow=xtls-rprx-vision&sni=www.sony.com&sid=bbb6129b0f#Babak-vlss-07-38-79",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-79",
-      "host": "5.202.14.218",
-      "port": 2083,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "225df24a1ee9dfc749dfba5b759403797337d2692b18ea029d38f2d823521a93",
-      "uri": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.149.80:443?sni=7aa271t.es1.h1clayd.click&flow=xtls-rprx-vision&fp=firefox&security=tls#Babak-vlss-07-38-78",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-78",
-      "host": "196.196.149.80",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "3210f364d6b7223faf904ecac97846982444e4ec71132e0a0167d3f45e1fa916",
-      "uri": "ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@38.75.136.135:2375#Babak-ss-07-38-77",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-77",
-      "host": "38.75.136.135",
-      "port": 2375,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "c413c52ee70e6f80c0e7563a5ba882ebcd106c02fe24d127817426a73b106a77",
-      "uri": "vless://8215052e-4e1e-4205-948e-084eb0b4efee@5.202.14.218:2083?flow=xtls-rprx-vision&security=reality&sni=www.sony.com&fp=firefox&pbk=wsoMEZUh-R_4i4TUwmPi3o0UIwaD7EcwGHl_Z-YQVR4&sid=bbb6129b0f#Babak-vlss-07-38-76",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-76",
-      "host": "5.202.14.218",
-      "port": 2083,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "cbba08a996bcd939a3204f0bae897480b8723dc7e7058ff6a2adaae2baf97bcc",
-      "uri": "ss://YWVzLTI1Ni1nY206S2l4THZLendqZWtHMDBybQ==@38.86.135.169:5500#Babak-ss-07-38-75",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-75",
-      "host": "38.86.135.169",
-      "port": 5500,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "bda67138ba023fc7e11fe7a5d06574c5f0af5f130de2221d6ebec6c7c3a3d230",
-      "uri": "vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@ev.zoom.us:8443?&security=tls&fp=chrome&sni=free-server.techsonic.dev&type=ws&headerType=none&host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev#Babak-vlss-07-38-74",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-74",
-      "host": "ev.zoom.us",
-      "port": 8443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "9f1ea62124259f174f9ff9440233bdeb7f6ff0a5b05163a064148fa1331d71f1",
-      "uri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?sni=yahoo.com&flow=xtls-rprx-vision&fp=ios&security=tls#Babak-vlss-07-38-73",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-73",
-      "host": "82.39.171.12",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "974337e50c60c7fb6835df7b9ecab90fd950d44bb215b56f7cb4871cf1e63c40",
-      "uri": "ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@38.68.134.191:5000#Babak-ss-07-38-72",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-72",
-      "host": "38.68.134.191",
-      "port": 5000,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "ddf7bb13902df5b2b06f1c55bb278e474e885171ce18a41ac326d8b345b494d4",
-      "uri": "vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443?security=tls&sni=free-server.techsonic.dev&type=ws&host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&fp=chrome#Babak-vlss-07-38-71",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-71",
-      "host": "141.193.213.21",
-      "port": 8443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "59111c657fd3d504af8451bcda5b2b39848e42f8b968ea171002b0836d6878d0",
-      "uri": "ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@167.88.63.82:5001#Babak-ss-07-38-70",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-70",
-      "host": "167.88.63.82",
-      "port": 5001,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "99a2f9067cec870b7b74a5ba6e42db38153dc2ee9b4de8e5711706f839cf3dd4",
-      "uri": "vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?fp=chrome&host=xinnusvpn.duckdns.org&path=%2Fwsnl&security=tls&sni=xinnusvpn.duckdns.org&type=ws#Babak-vlss-07-38-69",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-69",
-      "host": "xinnusvpn.duckdns.org",
-      "port": 8443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "5f598c8ffdb1b7113682886363da2972c89d38128bc4e4c572295cd64c4826b1",
-      "uri": "ss://YWVzLTI1Ni1nY206VEV6amZBWXEySWp0dW9T@172.99.188.99:6679#Babak-ss-07-38-68",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-68",
-      "host": "172.99.188.99",
-      "port": 6679,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "8cd65f46f59c76274da02debdc1c9ae71bc37cff7abffd9fcc4f1db2738a9dd3",
-      "uri": "ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@38.75.136.135:3389#Babak-ss-07-38-67",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-67",
-      "host": "38.75.136.135",
-      "port": 3389,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "f3b02342bbf92437342d881fb3de0ee2a0180efcfcd74edfcf63aadf0874f439",
-      "uri": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.68.134.85:443#Babak-ss-07-38-66",
-      "protocol": "ss",
-      "name": "Babak-ss-07-38-66",
-      "host": "38.68.134.85",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "v2ray-aggregator",
-          "name": "V2Ray Aggregator",
-          "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt"
-        }
-      ]
-    },
-    {
-      "id": "64c16ed6609f50ddae5a54f7b7b58a7ff9ba08b1d121ec047d74fefd446c3269",
-      "uri": "vless://eaf76557-2219-4799-8171-d7020adfefd0@45.130.125.151:443?type=ws&security=tls&fp=chrome&host=fancy-mouse-6aff.wixit71180.workers.dev#Babak-vlss-07-38-65",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-65",
-      "host": "45.130.125.151",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "68d7e36ed96d303b70ec8e5b5090677cfd34e4f4f65981872f32ee12495ea5cd",
-      "uri": "vless://0b6a7fe0-206b-4071-9f96-cd397d1ec01a@193.124.56.100:443?sni=parchment.merlano.monster&type=ws&host=parchment.merlano.monster&path=/api/de7/streamfp=firefox&security=tls#Babak-vlss-07-38-64",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-64",
-      "host": "193.124.56.100",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "13ab5667653ff4dc0551926f583b1a0c062596ec275160ce4531767cc247f593",
-      "uri": "vless://9000a7f3-df2a-49a8-ae56-3e7777bd32f7@109.248.17.252:443?sni=v4.clequinix.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&serviceName=v4-clequinix-globalinetforallalwaysandneverbanyoubelieveme-com&fp=firefox&security=tls#Babak-vlss-07-38-63",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-63",
-      "host": "109.248.17.252",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "4d50780cca49bf43c20b0d6438ff8b95116372a2590818e46d60a25cbd287c4b",
-      "uri": "vless://83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e@mintleaf.moltex.click:443?sni=mintleaf.moltex.click&alpn=http/1.1&type=ws&host=mintleaf.moltex.click&path=/api/de4/streamfp=firefox&security=tls#Babak-vlss-07-38-62",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-62",
-      "host": "mintleaf.moltex.click",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "39700512c048821dbee9537c3eceb22c04f8f2e79181dd92020e5d91723d222b",
-      "uri": "vless://eaf76557-2219-4799-8171-d7020adfefd0@45.130.125.151:443?headerType=none&host=fancy-mouse-6aff.wixit71180.workers.dev&path=%2F&security=tls&sni=fancy-mouse-6aff.wixit71180.workers.dev&type=ws&fp=ios#Babak-vlss-07-38-61",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-61",
-      "host": "45.130.125.151",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "93306beca8c8cba5c5de6c2e6e1611fe5158fd18add82763375df4abcbef5525",
-      "uri": "vless://83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e@188.214.37.231:443?sni=lagoon.gerqix.online&alpn=http/1.1&type=ws&host=lagoon.gerqix.online&path=/api/de5/streamfp=firefox&security=tls#Babak-vlss-07-38-60",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-60",
-      "host": "188.214.37.231",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "409821bd7063cc663763a1134233c72db1e650e5bf0b20d49b8b7a2d7d43f4c2",
-      "uri": "vless://9afdc92d-4e88-4787-8d75-c95f7685d294@free-server.techsonic.dev:443?sni=aka.ms&fp=chrome&security=tls#Babak-vlss-07-38-59",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-59",
-      "host": "free-server.techsonic.dev",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "e085523bc5749301f857891199106045e2039ca4ab537ed95cafd65ac3748dcf",
-      "uri": "vless://920b3cd9-4f82-4669-bbd2-d4a28b9052c6@146.103.43.70:9543?#Babak-vlss-07-38-58",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-58",
-      "host": "146.103.43.70",
-      "port": 9543,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "f1251299bf6d44ee4bf774aa489be6adc5edf811c5cb6701f4204b69ba683c02",
-      "uri": "vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.33.67:443?sni=e2.cdnwh.icu&alpn=http/1.1&type=ws&host=e2.cdnwh.icu&path=/stream/segment/3078a41dd7eb/fp=firefox&security=tls#Babak-vlss-07-38-57",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-57",
-      "host": "188.225.33.67",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "9c4fae2a190709ba8dcbf7b4095a559552bdd85580b0d2523136482e9c328af0",
-      "uri": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?type=ws&security=tls&fp=chrome&host=workers.jijew83195.workers.dev#Babak-vlss-07-38-56",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-56",
-      "host": "104.18.151.231",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "b22c78e7fd02a4e5be1b60f745cf628124006400c23d4540eee27f7c594ca3d6",
-      "uri": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?type=ws&security=tls&fp=chrome&host=steep-lake-615e.xeremed6978165.workers.dev#Babak-vlss-07-38-55",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-55",
-      "host": "104.18.151.231",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "848455013bda24b4932cb3b145337df146a39f8b565940b23b31bbce7bcda1f0",
-      "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?sni=freeceshi6.frii.site&type=ws&host=freeceshi6.frii.site&path=/proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls#Babak-vlss-07-38-54",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-54",
-      "host": "172.64.154.113",
-      "port": 8443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "0769c22099a81f47f1f1979f1e1ef1a77dc6cccf311bb71893de142d1fd8ee28",
-      "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.visa.com:2083?sni=v4-77j.pages.dev&type=ws&host=v4-77j.pages.dev&path=/fp=chrome&security=tls#Babak-vlss-07-38-53",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-53",
-      "host": "www.visa.com",
-      "port": 2083,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
-        }
-      ]
-    },
-    {
-      "id": "2371dfe711ae649f7988fe48d8832397cf61288c1365e6191cad556d73279d17",
-      "uri": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?type=ws&security=tls&fp=chrome&host=hidden-star-98c5.tebohi79684008.workers.dev#Babak-vlss-07-38-52",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-52",
-      "host": "104.18.151.231",
-      "port": 443,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "igareck-black-vless",
-          "name": "iGareck Black VLESS",
-          "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt"
-        }
-      ]
-    },
-    {
-      "id": "865068f71c0488494eb2716a8cc98a7be92e93150b9f6b1e0c53bbce1faa97fb",
-      "uri": "vless://8dbcaf09-aa30-4367-9d8e-2762e66141d1@speedtest.org:80?type=ws&host=WwW.SpeedTest.Net.WhiteBer.InsisTom.D6625996.V20.SiMansaNaT.Ir.&path=#Babak-vlss-07-38-51",
-      "protocol": "vless",
-      "name": "Babak-vlss-07-38-51",
-      "host": "speedtest.org",
-      "port": 80,
-      "firstSeenAt": "2026-11-28T02:44:27Z",
-      "sources": [
-        {
-          "id": "no-more-walls",
-          "name": "No More Walls",
-          "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt"
         }
       ]
     }
