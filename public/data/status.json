@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "success",
-  "startedAt": "2026-12-08T05:05:51Z",
-  "finishedAt": "2026-12-08T05:05:52Z",
-  "lastSuccessfulAt": "2026-12-08T05:05:51Z",
+  "startedAt": "2026-12-08T18:38:44Z",
+  "finishedAt": "2026-12-08T18:38:45Z",
+  "lastSuccessfulAt": "2026-12-08T18:38:44Z",
   "added": 50,
   "target": 50,
-  "totalUnique": 6600,
-  "duplicateCount": 32,
-  "invalidCount": 0,
+  "totalUnique": 6650,
+  "duplicateCount": 35,
+  "invalidCount": 2,
   "scheduleHours": 2,
   "snapshotLimit": 1000,
   "sources": [
@@ -20,7 +20,7 @@
       "candidates": 4422,
       "valid": 44,
       "invalid": 0,
-      "added": 10,
+      "added": 25,
       "error": null,
       "scanned": 44
     },
@@ -30,28 +30,28 @@
       "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
       "status": "success",
       "candidates": 295,
-      "valid": 42,
-      "invalid": 0,
-      "added": 19,
+      "valid": 41,
+      "invalid": 2,
+      "added": 12,
       "error": null,
-      "scanned": 42
+      "scanned": 43
     },
     {
       "id": "igareck-black-vless",
       "name": "iGareck Black VLESS",
       "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
       "status": "success",
-      "candidates": 2708,
-      "valid": 42,
+      "candidates": 214,
+      "valid": 43,
       "invalid": 0,
-      "added": 21,
+      "added": 13,
       "error": null,
-      "scanned": 42
+      "scanned": 43
     }
   ],
   "errors": [],
   "connectionTested": false,
-  "deferredCandidates": 7343,
+  "deferredCandidates": 4844,
   "origin": "api",
-  "runId": "bc11f04f-ba75-47fc-bd45-da74f71837f6"
+  "runId": "e86e152d-116f-48a7-9b18-e0417324e200"
 }
