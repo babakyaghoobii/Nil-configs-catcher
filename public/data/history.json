@@ -2,6 +2,63 @@
   {
     "schemaVersion": 1,
     "state": "success",
+    "startedAt": "2026-12-19T18:35:01Z",
+    "finishedAt": "2026-12-19T18:35:02Z",
+    "lastSuccessfulAt": "2026-12-19T18:35:01Z",
+    "added": 50,
+    "target": 50,
+    "totalUnique": 7850,
+    "duplicateCount": 13,
+    "invalidCount": 0,
+    "scheduleHours": 2,
+    "snapshotLimit": 1000,
+    "sources": [
+      {
+        "id": "v2ray-aggregator",
+        "name": "V2Ray Aggregator",
+        "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
+        "status": "success",
+        "candidates": 4498,
+        "valid": 22,
+        "invalid": 0,
+        "added": 20,
+        "error": null,
+        "scanned": 22
+      },
+      {
+        "id": "no-more-walls",
+        "name": "No More Walls",
+        "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
+        "status": "success",
+        "candidates": 352,
+        "valid": 21,
+        "invalid": 0,
+        "added": 21,
+        "error": null,
+        "scanned": 21
+      },
+      {
+        "id": "igareck-black-vless",
+        "name": "iGareck Black VLESS",
+        "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
+        "status": "success",
+        "candidates": 213,
+        "valid": 21,
+        "invalid": 0,
+        "added": 9,
+        "error": null,
+        "scanned": 21
+      }
+    ],
+    "errors": [],
+    "connectionTested": false,
+    "deferredCandidates": 5000,
+    "origin": "api",
+    "runId": "6f62fdf0-a255-4097-bbc7-2b4fa3367ae9"
+  },
+  {
+    "schemaVersion": 1,
+    "state": "success",
     "startedAt": "2026-12-19T14:15:28Z",
     "finishedAt": "2026-12-19T14:15:29Z",
     "lastSuccessfulAt": "2026-12-19T14:15:28Z",
@@ -6781,62 +6838,5 @@
     "deferredCandidates": 4903,
     "origin": "api",
     "runId": "1bd3e067-aa9e-4d97-b634-e1b5fa8db10a"
-  },
-  {
-    "schemaVersion": 1,
-    "state": "success",
-    "startedAt": "2026-11-06T06:55:09Z",
-    "finishedAt": "2026-11-06T06:55:10Z",
-    "lastSuccessfulAt": "2026-11-06T06:55:09Z",
-    "added": 50,
-    "target": 50,
-    "totalUnique": 1850,
-    "duplicateCount": 65,
-    "invalidCount": 0,
-    "scheduleHours": 2,
-    "snapshotLimit": 1000,
-    "sources": [
-      {
-        "id": "v2ray-aggregator",
-        "name": "V2Ray Aggregator",
-        "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
-        "status": "success",
-        "candidates": 4541,
-        "valid": 44,
-        "invalid": 0,
-        "added": 16,
-        "error": null,
-        "scanned": 44
-      },
-      {
-        "id": "no-more-walls",
-        "name": "No More Walls",
-        "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
-        "status": "success",
-        "candidates": 393,
-        "valid": 42,
-        "invalid": 0,
-        "added": 0,
-        "error": null,
-        "scanned": 42
-      },
-      {
-        "id": "igareck-black-vless",
-        "name": "iGareck Black VLESS",
-        "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
-        "status": "success",
-        "candidates": 309,
-        "valid": 42,
-        "invalid": 0,
-        "added": 34,
-        "error": null,
-        "scanned": 42
-      }
-    ],
-    "errors": [],
-    "connectionTested": false,
-    "deferredCandidates": 5128,
-    "origin": "api",
-    "runId": "09b378fe-f66e-4651-831b-0207f9df1d16"
   }
 ]
