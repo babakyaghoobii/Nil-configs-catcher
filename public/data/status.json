@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "success",
-  "startedAt": "2026-12-20T05:11:02Z",
-  "finishedAt": "2026-12-20T05:11:02Z",
-  "lastSuccessfulAt": "2026-12-20T05:11:02Z",
+  "startedAt": "2026-12-20T12:27:38Z",
+  "finishedAt": "2026-12-20T12:27:39Z",
+  "lastSuccessfulAt": "2026-12-20T12:27:38Z",
   "added": 50,
   "target": 50,
-  "totalUnique": 7950,
-  "duplicateCount": 127,
-  "invalidCount": 1,
+  "totalUnique": 8000,
+  "duplicateCount": 62,
+  "invalidCount": 0,
   "scheduleHours": 2,
   "snapshotLimit": 1000,
   "sources": [
@@ -17,41 +17,41 @@
       "name": "V2Ray Aggregator",
       "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
       "status": "success",
-      "candidates": 4498,
-      "valid": 65,
-      "invalid": 1,
-      "added": 27,
+      "candidates": 4459,
+      "valid": 44,
+      "invalid": 0,
+      "added": 4,
       "error": null,
-      "scanned": 66
+      "scanned": 44
     },
     {
       "id": "no-more-walls",
       "name": "No More Walls",
       "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
       "status": "success",
-      "candidates": 437,
-      "valid": 64,
+      "candidates": 389,
+      "valid": 42,
       "invalid": 0,
-      "added": 8,
+      "added": 14,
       "error": null,
-      "scanned": 64
+      "scanned": 42
     },
     {
       "id": "igareck-black-vless",
       "name": "iGareck Black VLESS",
       "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
       "status": "success",
-      "candidates": 3562,
-      "valid": 63,
+      "candidates": 360,
+      "valid": 42,
       "invalid": 0,
-      "added": 15,
+      "added": 32,
       "error": null,
-      "scanned": 63
+      "scanned": 42
     }
   ],
   "errors": [],
   "connectionTested": false,
-  "deferredCandidates": 8319,
+  "deferredCandidates": 5096,
   "origin": "api",
-  "runId": "0c42b3b8-9ef5-4d34-b300-52fef41960bc"
+  "runId": "4be36c41-d090-49f5-a772-7dd512536d0b"
 }
