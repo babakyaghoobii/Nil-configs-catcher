@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "success",
-  "startedAt": "2026-12-22T15:55:20Z",
-  "finishedAt": "2026-12-22T15:55:21Z",
-  "lastSuccessfulAt": "2026-12-22T15:55:20Z",
+  "startedAt": "2026-12-22T21:30:38Z",
+  "finishedAt": "2026-12-22T21:30:39Z",
+  "lastSuccessfulAt": "2026-12-22T21:30:38Z",
   "added": 50,
   "target": 50,
-  "totalUnique": 8350,
-  "duplicateCount": 109,
-  "invalidCount": 1,
+  "totalUnique": 8400,
+  "duplicateCount": 52,
+  "invalidCount": 0,
   "scheduleHours": 2,
   "snapshotLimit": 1000,
   "sources": [
@@ -17,41 +17,41 @@
       "name": "V2Ray Aggregator",
       "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
       "status": "success",
-      "candidates": 4577,
-      "valid": 66,
+      "candidates": 4508,
+      "valid": 44,
       "invalid": 0,
-      "added": 20,
+      "added": 22,
       "error": null,
-      "scanned": 66
+      "scanned": 44
     },
     {
       "id": "no-more-walls",
       "name": "No More Walls",
       "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
       "status": "success",
-      "candidates": 397,
-      "valid": 64,
+      "candidates": 395,
+      "valid": 42,
       "invalid": 0,
-      "added": 5,
+      "added": 11,
       "error": null,
-      "scanned": 64
+      "scanned": 42
     },
     {
       "id": "igareck-black-vless",
       "name": "iGareck Black VLESS",
       "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
       "status": "success",
-      "candidates": 586,
-      "valid": 62,
-      "invalid": 1,
-      "added": 25,
+      "candidates": 187,
+      "valid": 42,
+      "invalid": 0,
+      "added": 17,
       "error": null,
-      "scanned": 63
+      "scanned": 42
     }
   ],
   "errors": [],
   "connectionTested": false,
-  "deferredCandidates": 5400,
+  "deferredCandidates": 4988,
   "origin": "api",
-  "runId": "41ba4ca1-d82f-4e0f-aa3c-690f3f1a2baf"
+  "runId": "47206711-d97d-447f-a8bc-b23b113e712a"
 }
