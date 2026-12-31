@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "success",
-  "startedAt": "2026-12-31T17:55:58Z",
-  "finishedAt": "2026-12-31T17:55:59Z",
-  "lastSuccessfulAt": "2026-12-31T17:55:58Z",
+  "startedAt": "2026-12-31T23:40:02Z",
+  "finishedAt": "2026-12-31T23:40:03Z",
+  "lastSuccessfulAt": "2026-12-31T23:40:02Z",
   "added": 50,
   "target": 50,
-  "totalUnique": 9900,
-  "duplicateCount": 334,
-  "invalidCount": 1,
+  "totalUnique": 9950,
+  "duplicateCount": 182,
+  "invalidCount": 0,
   "scheduleHours": 2,
   "snapshotLimit": 1000,
   "sources": [
@@ -17,41 +17,41 @@
       "name": "V2Ray Aggregator",
       "url": "https://github.com/mahdibland/V2RayAggregator/blob/master/sub/sub_merge.txt",
       "status": "success",
-      "candidates": 4222,
-      "valid": 132,
+      "candidates": 4210,
+      "valid": 88,
       "invalid": 0,
-      "added": 4,
+      "added": 19,
       "error": null,
-      "scanned": 132
+      "scanned": 88
     },
     {
       "id": "no-more-walls",
       "name": "No More Walls",
       "url": "https://github.com/peasoft/NoMoreWalls/blob/master/list_raw.txt",
       "status": "success",
-      "candidates": 324,
-      "valid": 126,
-      "invalid": 1,
-      "added": 13,
+      "candidates": 331,
+      "valid": 84,
+      "invalid": 0,
+      "added": 0,
       "error": null,
-      "scanned": 127
+      "scanned": 84
     },
     {
       "id": "igareck-black-vless",
       "name": "iGareck Black VLESS",
       "url": "https://github.com/igareck/vpn-configs-for-russia/blob/main/BLACK_VLESS_RUS.txt",
       "status": "success",
-      "candidates": 149,
-      "valid": 126,
+      "candidates": 250,
+      "valid": 84,
       "invalid": 0,
-      "added": 33,
+      "added": 31,
       "error": null,
-      "scanned": 126
+      "scanned": 84
     }
   ],
   "errors": [],
   "connectionTested": false,
-  "deferredCandidates": 4310,
+  "deferredCandidates": 4559,
   "origin": "api",
-  "runId": "1712e762-023f-4a47-832b-01af08e03f3a"
+  "runId": "3a73a7f7-5d40-47f3-945d-f8fbc4744296"
 }
