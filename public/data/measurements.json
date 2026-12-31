@@ -1,17 +1,42 @@
 {
   "schemaVersion": 1,
-  "measuredAt": "2026-12-30T19:39:02+00:00",
+  "measuredAt": "2026-12-31T01:06:19+00:00",
   "results": {
+    "22307aa364e23ef23d50008e5506a07b47c9b8f3417b507144dd6040d0ffe8df": {
+      "state": "failed"
+    },
+    "81bcd73e30bddeab29fa8e0108478b8c2037912f274192b9d1c9a59b590eb0e7": {
+      "state": "failed"
+    },
+    "c73f0694fb3b20799e7b573a6ec6bb6932f02062c43f52cd729478abe77ce874": {
+      "state": "reachable",
+      "latencyMs": 1426
+    },
+    "add75bfea86238c2da6d30e5cb85531bfb3ce7cedca43b99a2815a12d0026b79": {
+      "state": "reachable",
+      "latencyMs": 4568
+    },
+    "2a5a5f099e5ac9a440d312a2e0685bfe17496117561bf50fa4b44c50e94fbbb2": {
+      "state": "reachable",
+      "latencyMs": 4568
+    },
+    "2b4861a79e1706492ce94bddeb28db6f9033b14ba0b9bb2ea143da7d27fd3a12": {
+      "state": "reachable",
+      "latencyMs": 4567
+    },
+    "7fcce275772b9c22635843747ec811d64c61f5e53561bfc69913dce2ee53c3e6": {
+      "state": "failed"
+    },
     "5f985324c2ba85a7f4e2e6bcea19d72b6e3a0c2c959e9e228e87be98fc6576a6": {
       "state": "failed"
     },
     "46ef095a3b2645b89c2fa086b8f6dfbaae7194b6b90449fd9f6468b204508890": {
       "state": "reachable",
-      "latencyMs": 5972
+      "latencyMs": 1553
     },
     "cf8dd9f4651119e65e8dff42638cc7d289e310b4646f75ae2d96ea45b3305a34": {
       "state": "reachable",
-      "latencyMs": 1325
+      "latencyMs": 1397
     },
     "7f54c065e67da28a246ee410b82f07a35498d7abc8c9b4763f0317ca3a162aae": {
       "state": "failed"
@@ -36,25 +61,26 @@
     },
     "9c44df5b4a4934c330a7cf33f2765581065d98a5b2f63a16f3342870d930bea3": {
       "state": "reachable",
-      "latencyMs": 1105
+      "latencyMs": 913
     },
     "ee966d6765725e971af83537cdaf53ce236b10701629d32cc98dcb7c6038c891": {
       "state": "reachable",
-      "latencyMs": 1073
+      "latencyMs": 1159
     },
     "b11403009b10b0316b6f638b2c70a286afa8b7931231b30866d298c4918b6e10": {
       "state": "failed"
     },
     "cf909dd5ee3e0aaaa8627ed6511ea2585ca62a5b707f86b70b6e713dedd371c3": {
       "state": "reachable",
-      "latencyMs": 4230
+      "latencyMs": 864
     },
     "cb5aa163b9a547b8b1e38a9a1b96e487cb80eaa27c4753c7d1096f0e68f63f5a": {
       "state": "reachable",
-      "latencyMs": 2235
+      "latencyMs": 885
     },
     "91b4abf0a4eeae10ad357a9966ca7b99b5da05fdb6c375ae373351d4cc1d5682": {
-      "state": "failed"
+      "state": "reachable",
+      "latencyMs": 183
     },
     "9eab3e593877effc61c3734c4b1a36f3a2e408bd62617047b21db72fc8927037": {
       "state": "failed"
@@ -67,11 +93,11 @@
     },
     "be39953341011dc4a1b98a1e2cc075ca977d7958274ab03e070a54ec56915d1e": {
       "state": "reachable",
-      "latencyMs": 3524
+      "latencyMs": 2854
     },
     "50c32882ef73eaf0a976a70bddaffa3f5c54e10463d1de00cfa9e0db47c605ab": {
       "state": "reachable",
-      "latencyMs": 3056
+      "latencyMs": 1899
     },
     "97c9c8d46352f49658237645ecbe5fac891443846ee52a6bccc2df3258e4d7f4": {
       "state": "failed"
@@ -105,7 +131,7 @@
     },
     "6e23761806f286a6ac9b15d90991dbe9667f0e21c41034ccdb7347a4df13919b": {
       "state": "reachable",
-      "latencyMs": 4569
+      "latencyMs": 2424
     },
     "039335a4633256d459902edd3adba13844bd83e25976ce169097530054ee61dd": {
       "state": "failed"
@@ -115,7 +141,7 @@
     },
     "457ca8262eb27099985ff378881dc07775ee09f38b73b1ae0c6c9828c755bc30": {
       "state": "reachable",
-      "latencyMs": 4989
+      "latencyMs": 1414
     },
     "5fe1907163c5e172cfb557e7904bd910b9c1348cf8afa5e0fc13de081776164b": {
       "state": "failed"
@@ -139,21 +165,24 @@
       "state": "failed"
     },
     "a27f6f5bc914d0b93763b37dc33354e04b03f1d10c32c5e788ca70b606af2042": {
-      "state": "failed"
+      "state": "reachable",
+      "latencyMs": 823
     },
     "b6d04607f6da4ba020c5cd8a2456e51cf00ac0e75ad19b3e1451743b9c5cf946": {
       "state": "reachable",
-      "latencyMs": 5272
+      "latencyMs": 5660
     },
     "b30a99ced75616325b57780e78ba3b5148c17fa75db57eeffffccf0c2750c279": {
-      "state": "failed"
+      "state": "reachable",
+      "latencyMs": 1238
     },
     "4af8640607c99e4d8cca2d4e334a61a68a04e35f3861f8b72b757e1fb58534a8": {
       "state": "reachable",
-      "latencyMs": 6471
+      "latencyMs": 1859
     },
     "3a42a72ba1b8c7ed9345046eb692b4aa34a182768a97feb95ac6fd2318243c0b": {
-      "state": "failed"
+      "state": "reachable",
+      "latencyMs": 3163
     },
     "ed972a00691ea98357150facfcbee1b00d04e14f4af4f433fccd6d9e8db9f1d9": {
       "state": "failed"
@@ -171,27 +200,6 @@
       "state": "failed"
     },
     "74ea191d0217744de2abd734412fb764edb26bdc2ae9f03e1cd488076b157946": {
-      "state": "failed"
-    },
-    "4d233a3271572f716f13e524fd2786813c77170da839f2af579729e0a0aef09e": {
-      "state": "failed"
-    },
-    "850fbd1ed1a58b3af14cfbf805f323b180d6795412f95791801418bcc6b2e52f": {
-      "state": "failed"
-    },
-    "6d969bab02dcc3c8206b9f05706d1456d2e81a23bf8e6b6e3ea2bb16a97671ee": {
-      "state": "failed"
-    },
-    "c7fc62b5cb772b8dd63d18042efb5b4923fa36862e45fbc1c5f9b8fa3b480a75": {
-      "state": "failed"
-    },
-    "dcbfb63de5611a748a6d9028eda1dd5c660b9291b0002d732ee23313bf88db39": {
-      "state": "failed"
-    },
-    "69002762acb7717fd88d8a78eedc27eb8b1e09da3e078ca0774dd95d1d2e8459": {
-      "state": "failed"
-    },
-    "f5a1a0d2e6a83515e101f82d02a5e27844fa8b5716770e53dc2131e2ea4db11a": {
       "state": "failed"
     }
   }
